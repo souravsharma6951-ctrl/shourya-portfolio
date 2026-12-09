@@ -1,159 +1,295 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#10110f">
-  <meta name="description" content="Shourya's personal portfolio — projects, experiments and things built for the web.">
-  <title>Shourya — Personal Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div class="noise" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Shourya home">SH<span>_</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="nav" id="nav">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#arcade">Arcade</a>
-      <a href="#piano">Piano</a>
-      <a href="#contact" class="nav-contact">Say hello ↗</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero section-wrap" id="home">
-      <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR LEARNING & COLLABORATION · INDIA</div>
-      <div class="hero-grid">
-        <div>
-          <p class="pixel-label">PLAYER 01 · B.TECH STUDENT</p>
-          <h1>Building<br><span>the digital</span><br>playground<span class="lime">.</span></h1>
-          <p class="hero-copy">Hey, I'm <strong>Shourya</strong>. I’m learning to build useful, playful and good-looking things for the web — one project at a time.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
-            <a class="button button-ghost" href="#contact">Get in touch</a>
-          </div>
-        </div>
-        <div class="hero-art" aria-label="Decorative abstract portfolio graphic">
-          <div class="art-top"><span>WEB / EXPERIMENTS</span><span>001—026</span></div>
-          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="art-core">SH<span>_</span></div>
-          <div class="art-chip chip-one">HTML</div>
-          <div class="art-chip chip-two">CSS</div>
-          <div class="art-chip chip-three">JS</div>
-          <div class="art-bottom"><span>CURIOUS BY DEFAULT</span><span>EST. 2026</span></div>
-        </div>
-      </div>
-      <div class="quick-stats">
-        <div><span class="stat-number">01</span><span class="stat-label">Curiosity level</span></div>
-        <div><span class="stat-number">∞</span><span class="stat-label">Ideas to build</span></div>
-        <div><span class="stat-number">2026</span><span class="stat-label">The journey</span></div>
-      </div>
-    </section>
-
-    <section class="section-wrap section-block" id="about">
-      <div class="section-kicker">01 / A LITTLE ABOUT ME</div>
-      <div class="about-grid">
-        <h2>Learning by<br><span>making things.</span></h2>
-        <div class="about-text">
-          <p>I'm a B.Tech student interested in technology, web development and interactive experiences. I enjoy understanding how things work and turning ideas into small, working projects.</p>
-          <p>This portfolio is my digital workshop. It will grow as I learn, experiment and build.</p>
-          <div class="skill-list">
-            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Problem solving</span><span>Always learning</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-wrap section-block" id="projects">
-      <div class="section-heading">
-        <div><div class="section-kicker">02 / SELECTED EXPERIMENTS</div><h2>Things I've <span>built.</span></h2></div>
-        <p>A few interactive demos are included below. Replace these with your own projects as you create them.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project-card project-lime">
-          <div class="project-visual visual-tic"><div class="tic-mini">× <i>○</i><br>○ <i>×</i><br>× <i>○</i></div><span class="visual-index">01</span></div>
-          <div class="project-info"><div class="project-type">GAME · JAVASCRIPT</div><h3>Tic Tac Toe</h3><p>A classic two-player game. Take turns, make a line and win.</p><a href="#arcade" class="text-link">Play the demo ↗</a></div>
-        </article>
-        <article class="project-card project-purple">
-          <div class="project-visual visual-reaction"><div class="reaction-ring">GO!</div><span class="visual-index">02</span></div>
-          <div class="project-info"><div class="project-type">MINI GAME · DOM</div><h3>Reaction Test</h3><p>How fast can you react? Test your reflexes against the clock.</p><a href="#arcade" class="text-link">Play the demo ↗</a></div>
-        </article>
-        <article class="project-card project-orange">
-          <div class="project-visual visual-piano"><div class="mini-keys"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="visual-index">03</span></div>
-          <div class="project-info"><div class="project-type">AUDIO · WEB API</div><h3>Browser Piano</h3><p>A tiny keyboard that makes sound directly in your browser.</p><a href="#piano" class="text-link">Play the piano ↗</a></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section-wrap section-block arcade-section" id="arcade">
-      <div class="section-kicker">03 / THE ARCADE</div>
-      <div class="section-heading"><h2>Take a <span>break.</span></h2><p>These demos run right here in your browser. No downloads needed.</p></div>
-      <div class="arcade-grid">
-        <div class="game-panel">
-          <div class="panel-top"><span class="pixel-label">GAME 001</span><span class="game-status">2 PLAYERS</span></div>
-          <h3>Tic Tac Toe</h3>
-          <p class="muted">First to get three in a row wins.</p>
-          <div class="game-message" id="ticMessage" aria-live="polite">X's turn</div>
-          <div class="tic-board" id="ticBoard">
-            <button data-cell="0" aria-label="Cell 1"></button><button data-cell="1" aria-label="Cell 2"></button><button data-cell="2" aria-label="Cell 3"></button>
-            <button data-cell="3" aria-label="Cell 4"></button><button data-cell="4" aria-label="Cell 5"></button><button data-cell="5" aria-label="Cell 6"></button>
-            <button data-cell="6" aria-label="Cell 7"></button><button data-cell="7" aria-label="Cell 8"></button><button data-cell="8" aria-label="Cell 9"></button>
-          </div>
-          <button class="button button-primary small-button" id="resetTic">Restart game ↻</button>
-        </div>
-        <div class="game-panel reaction-panel">
-          <div class="panel-top"><span class="pixel-label">GAME 002</span><span class="game-status">REFLEX TEST</span></div>
-          <h3>Reaction Test</h3>
-          <p class="muted">Tap when the panel turns green. Don't jump the gun.</p>
-          <button class="reaction-box" id="reactionBox">Press start</button>
-          <p class="reaction-result" id="reactionResult" aria-live="polite">Your best time: —</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-wrap section-block piano-section" id="piano">
-      <div class="section-kicker">04 / MAKE SOME NOISE</div>
-      <div class="section-heading"><h2>A tiny <span>piano.</span></h2><p>Tap a key or use your keyboard: A W S E D F T G Y H U J.</p></div>
-      <div class="piano-shell">
-        <div class="piano-label"><span>SH_ PIANO</span><span>ONE OCTAVE · C MAJOR</span></div>
-        <div class="piano" id="pianoKeys">
-          <button class="white-key" data-note="C4" data-key="A"><span>C</span></button>
-          <button class="black-key" data-note="C#4" data-key="W"><span>C#</span></button>
-          <button class="white-key" data-note="D4" data-key="S"><span>D</span></button>
-          <button class="black-key" data-note="D#4" data-key="E"><span>D#</span></button>
-          <button class="white-key" data-note="E4" data-key="D"><span>E</span></button>
-          <button class="white-key" data-note="F4" data-key="F"><span>F</span></button>
-          <button class="black-key" data-note="F#4" data-key="T"><span>F#</span></button>
-          <button class="white-key" data-note="G4" data-key="G"><span>G</span></button>
-          <button class="black-key" data-note="G#4" data-key="Y"><span>G#</span></button>
-          <button class="white-key" data-note="A4" data-key="H"><span>A</span></button>
-          <button class="black-key" data-note="A#4" data-key="U"><span>A#</span></button>
-          <button class="white-key" data-note="B4" data-key="J"><span>B</span></button>
-        </div>
-        <p class="piano-hint">TIP: Turn your volume up. Audio starts after your first tap.</p>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="section-wrap contact-inner">
-        <div class="section-kicker">05 / YOUR TURN</div>
-        <h2>Have an idea?<br><span>Let's connect.</span></h2>
-        <p>Want to collaborate, share feedback or just say hello? My inbox is open.</p>
-        <a class="button button-primary" href="mailto:your.email@example.com">Email me ↗</a>
-        <div class="social-links">
-          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-          <a href="#home">Back to top ↑</a>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer"><span>© <span id="year"></span> SHOURYA_</span><span>DESIGNED & BUILT WITH CURIOSITY.</span></footer>
-  <script src="script.js"></script>
-</body>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta name="theme-color" content="#080d1a">
+        <meta name="description" content="Shourya — Student and aspiring developer.">
+        <title>Shourya | Student & Aspiring Developer</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <div class="glow g1"></div>
+        <div class="glow g2"></div>
+        <header>
+            <a class="logo" href="#home">
+                SH<span>.</span>
+            </a>
+            <button id="menu" aria-label="Toggle menu" aria-expanded="false">☰</button>
+            <nav id="nav">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#playground">Playground</a>
+                <a class="nav-cta" href="#contact">Let's talk ↗</a>
+            </nav>
+        </header>
+        <main>
+            <section class="hero wrap" id="home">
+                <div class="hero-copy">
+                    <p class="eyebrow">
+                        <i></i> STUDENT & ASPIRING DEVELOPER · INDIA
+                    </p>
+                    <h1>
+                        Building my<br>corner of the<br>
+                        <em>digital world.</em>
+                    </h1>
+                    <p class="intro">
+                        Hey, I'm <b>Shourya</b> — a student exploring web development, programming and creative ideas. I enjoy turning curiosity into things you can click, use and experience.
+                    </p>
+                    <div class="actions">
+                        <a class="btn primary" href="#projects">Explore my work ↗</a>
+                        <a class="btn secondary" href="#contact">Get in touch</a>
+                    </div>
+                    <p class="meta">
+                        — Curious by default <span>— Learning by building</span>
+                    </p>
+                </div>
+                <div class="visual">
+                    <div class="orbit o1"></div>
+                    <div class="orbit o2"></div>
+                    <div class="float f1">&lt;/ &gt; CODE</div>
+                    <div class="float f2">✳ KEEP CREATING</div>
+                    <div class="monogram-card">
+                        <div class="micro">
+                            <span>PERSONAL MARK</span>
+                            <span>001 / SH</span>
+                        </div>
+                        <div class="monogram">
+                            SH<span>.</span>
+                        </div>
+                        <div class="micro">
+                            <span>IDEAS → INTERFACES</span>
+                            <span class="bars">▂ ▅ ▃ ▆</span>
+                        </div>
+                    </div>
+                </div>
+                <a class="scroll" href="#about">SCROLL TO EXPLORE ↓</a>
+            </section>
+            <section class="wrap section" id="about">
+                <p class="eyebrow">01 / A LITTLE INTRO</p>
+                <h2>
+                    Learning today.<br>
+                    <span>Building for tomorrow.</span>
+                </h2>
+                <div class="about-grid">
+                    <div>
+                        <p class="big-copy">I'm a B.Tech student with a growing interest in how the web works — from the first line of code to the final user experience.</p>
+                        <p class="muted">I’m strengthening my programming fundamentals and learning to build useful, responsive web experiences. This portfolio is my digital space to document what I make, what I learn and what I want to try next.</p>
+                    </div>
+                    <aside class="note">
+                        <b>✦</b>
+                        <small>CURRENT MINDSET</small>
+                        <p>
+                            Stay curious.<br>Build consistently.<br>Improve every version.
+                        </p>
+                        <label>SH / 2026</label>
+                    </aside>
+                </div>
+            </section>
+            <section class="wrap section" id="skills">
+                <div class="section-top">
+                    <div>
+                        <p class="eyebrow">02 / MY TOOLKIT</p>
+                        <h2>
+                            Skills in progress<span class="blue">.</span>
+                        </h2>
+                    </div>
+                    <p class="muted side-note">A snapshot of what I'm learning and practising. This list will grow as I build more.</p>
+                </div>
+                <div class="skills">
+                    <article>
+                        <small>01</small>
+                        <b>&lt;/ &gt;</b>
+                        <h3>HTML & CSS</h3>
+                        <p>Structuring pages and styling responsive layouts.</p>
+                        <label>LEARNING & PRACTISING</label>
+                    </article>
+                    <article>
+                        <small>02</small>
+                        <b>JS</b>
+                        <h3>JavaScript</h3>
+                        <p>Adding interaction, logic and behaviour to websites.</p>
+                        <label>LEARNING & PRACTISING</label>
+                    </article>
+                    <article>
+                        <small>03</small>
+                        <b>C</b>
+                        <h3>C Programming</h3>
+                        <p>Building problem-solving and programming fundamentals.</p>
+                        <label>ACADEMIC PRACTICE</label>
+                    </article>
+                    <article>
+                        <small>04</small>
+                        <b>Py</b>
+                        <h3>Python</h3>
+                        <p>Exploring programming through small programs.</p>
+                        <label>ACADEMIC PRACTICE</label>
+                    </article>
+                </div>
+            </section>
+            <section class="wrap section" id="projects">
+                <div class="section-top">
+                    <div>
+                        <p class="eyebrow">03 / SELECTED BUILDS</p>
+                        <h2>
+                            Things I've made<span class="blue">.</span>
+                        </h2>
+                    </div>
+                    <p class="muted side-note">Starter entries for your portfolio. Replace these with your own finished projects as you publish them.</p>
+                </div>
+                <div class="projects">
+                    <article>
+                        <div class="art art-web">
+                            <div class="window">
+                                <small>● ● ●</small>
+                                <strong>
+                                    YOUR<br>
+                                    <em>IDEA.</em>
+                                </strong>
+                                <i></i>
+                                <i></i>
+                                <i></i>
+                            </div>
+                            <label>WEB / 001</label>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <small>PORTFOLIO · WEB</small>
+                                <h3>Personal Portfolio</h3>
+                                <p>A responsive home for my work, learning journey and experiments.</p>
+                            </div>
+                            <a href="#home">↗</a>
+                        </div>
+                        <footer>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </footer>
+                    </article>
+                    <article>
+                        <div class="art art-game">
+                            <div class="mini-grid">
+                                <b>×</b>
+                                <b>○</b>
+                                <b>×</b>
+                                <b>○</b>
+                                <b>×</b>
+                                <b>○</b>
+                                <b>○</b>
+                                <b>×</b>
+                                <b>○</b>
+                            </div>
+                            <label>PLAY / 002</label>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <small>BROWSER GAME</small>
+                                <h3>Tic Tac Toe</h3>
+                                <p>A two-player game built with JavaScript.</p>
+                            </div>
+                            <a href="#playground">↗</a>
+                        </div>
+                        <footer>
+                            <span>JavaScript</span>
+                            <span>Game logic</span>
+                        </footer>
+                    </article>
+                    <article>
+                        <div class="art art-react">
+                            <div class="reaction-orb">
+                                0.24<small>SEC</small>
+                            </div>
+                            <label>TEST / 003</label>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <small>INTERACTIVE EXPERIMENT</small>
+                                <h3>Reaction Test</h3>
+                                <p>A quick experiment to test your reaction speed.</p>
+                            </div>
+                            <a href="#playground">↗</a>
+                        </div>
+                        <footer>
+                            <span>JavaScript</span>
+                            <span>DOM</span>
+                        </footer>
+                    </article>
+                </div>
+                <p class="disclaimer">Demo project descriptions are starter content. Only claim work you have actually built; replace these cards with your real projects.</p>
+            </section>
+            <section class="wrap section" id="playground">
+                <div class="section-top">
+                    <div>
+                        <p class="eyebrow">04 / THE PLAYGROUND</p>
+                        <h2>
+                            A little interaction<span class="blue">.</span>
+                        </h2>
+                    </div>
+                    <p class="muted side-note">Small browser experiments. No downloads or accounts — just open and play.</p>
+                </div>
+                <div class="playground">
+                    <article class="play-card">
+                        <div class="play-top">
+                            <small>GAME 001</small>
+                            <label>● LIVE</label>
+                        </div>
+                        <h3>Tic Tac Toe</h3>
+                        <p class="muted">Challenge a friend on the same screen.</p>
+                        <p id="ticStatus" class="status">X's turn</p>
+                        <div class="board" id="board">
+                            <button data-i="0"></button>
+                            <button data-i="1"></button>
+                            <button data-i="2"></button>
+                            <button data-i="3"></button>
+                            <button data-i="4"></button>
+                            <button data-i="5"></button>
+                            <button data-i="6"></button>
+                            <button data-i="7"></button>
+                            <button data-i="8"></button>
+                        </div>
+                        <button class="small-btn" id="reset">Restart game ↻</button>
+                    </article>
+                    <article class="play-card">
+                        <div class="play-top">
+                            <small>TEST 002</small>
+                            <label>● LIVE</label>
+                        </div>
+                        <h3>Reaction time</h3>
+                        <p class="muted">Tap when the panel turns blue. Don't jump the start.</p>
+                        <button class="reaction" id="reaction">
+                            <b id="reactionText">Start test</b>
+                            <small id="reactionHint">TAP TO BEGIN</small>
+                        </button>
+                        <p class="best" id="best">Best time: —</p>
+                    </article>
+                </div>
+            </section>
+            <section class="contact" id="contact">
+                <div class="wrap">
+                    <p class="eyebrow">05 / YOUR TURN</p>
+                    <h2>
+                        Have an idea?<br>
+                        <em>Let's connect.</em>
+                    </h2>
+                    <p class="muted contact-copy">I'm open to learning, collaborating on beginner-friendly projects and connecting with other curious builders.</p>
+                    <a class="btn primary" href="mailto:your-email@example.com?subject=Hello%20Shourya">Email me ↗</a>
+                    <p class="disclaimer">Before publishing, replace the sample email address with your real email and add your social profile links.</p>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer wrap">
+            <a class="logo" href="#home">
+                SH<span>.</span>
+            </a>
+            <p>
+                Designed & built by Shourya · <span id="year"></span>
+            </p>
+            <a href="#home">BACK TO TOP ↑</a>
+        </footer>
+    </body>
 </html>
