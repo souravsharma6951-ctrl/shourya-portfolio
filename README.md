@@ -28,8 +28,8 @@ A responsive personal portfolio built with plain HTML, CSS and JavaScript. No bu
 ## Customize before publishing
 Search in `index.html` and replace:
 - `Shourya` with the name you want displayed (if needed)
-- `your.email@example.com` with your real email
-- `https://github.com/` with your GitHub profile URL
+- `souravsharma6951@gmail.com` with your real email
+- `https://github.com/souravsharma6951-ctrl` with your GitHub profile URL
 - `https://www.linkedin.com/` with your LinkedIn profile URL
 - The About text and project cards with accurate details about you
 
