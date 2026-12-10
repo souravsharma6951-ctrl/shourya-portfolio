@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reaction Test | Shourya</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .game-page {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 30px 16px;
+    }
+
+    .game-box {
+      width: 100%;
+      max-width: 500px;
+      text-align: center;
+      background: linear-gradient(145deg, #111f36, #0d1729);
+      border: 1px solid rgba(124,196,255,.25);
+      border-radius: 16px;
+      padding: 28px;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 28px;
+      color: #70b9ff;
+      text-decoration: none;
+    }
+
+    .game-box h1 {
+      margin-bottom: 12px;
+    }
+
+    .game-box .muted {
+      margin-bottom: 20px;
+    }
+
+    .reaction-orb {
+      width: 200px;
+      height: 200px;
+      max-width: 65vw;
+      max-height: 65vw;
+      border-radius: 50%;
+      margin: 25px auto;
+      display: grid;
+      place-content: center;
+      gap: 8px;
+      cursor: pointer;
+      background: #142642;
+      border: 2px solid #7fc4ff;
+      color: white;
+      box-shadow: 0 0 40px #3592ff47;
+      user-select: none;
+    }
+
+    .reaction-orb.waiting {
+      background: #a43b48;
+      border-color: #ff8585;
+    }
+
+    .reaction-orb.ready {
+      background: #168b62;
+      border-color: #70ffc0;
+      box-shadow: 0 0 45px #35ffad77;
+    }
+
+    .reaction-orb strong {
+      font-size: 23px;
+    }
+
+    .reaction-orb small {
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    .best {
+      color: #9ccaff;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="game-page">
+    <div class="game-box">
+
+      <a href="index.html" class="back-link">
+        ← Back to Portfolio
+      </a>
+
+      <p class="eyebrow">PLAYGROUND / TEST 002</p>
+      <h1>Reaction Test</h1>
+
+      <p class="muted">
+        Wait for the green screen. Tap as quickly as possible!
+      </p>
+
+      <div class="reaction-orb" id="reaction">
+        <strong id="reactionText">TAP TO START</strong>
+        <small id="reactionHint">WAIT FOR GREEN</small>
+      </div>
+
+      <p class="best" id="best">Best: -- ms</p>
+
+    </div>
+  </main>
+
+  <script src="games.js"></script>
+</body>
+</html>
