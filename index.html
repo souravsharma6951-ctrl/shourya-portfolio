@@ -19,6 +19,7 @@
             <a class="logo" href="#home">
                 SH<span>.</span>
             </a>
+            <button id="openTerminalBtn" class="term-trigger" type="button" aria-label="Open developer terminal">&gt;_</button>
             <button id="menu" aria-label="Toggle menu" aria-expanded="false">☰</button>
             <nav id="nav">
                 <a href="#about">About</a>
@@ -80,13 +81,14 @@
                         <p class="big-copy">I'm a B.Tech student with a growing interest in how the web works — from the first line of code to the final user experience.</p>
                         <p class="muted">I’m strengthening my programming fundamentals and learning to build useful, responsive web experiences. This portfolio is my digital space to document what I make, what I learn and what I want to try next.</p>
                     </div>
-                    <aside class="note">
+                    <aside class="note" id="mindsetCard">
                         <b>✦</b>
                         <small>CURRENT MINDSET</small>
-                        <p>
+                        <p id="mindsetText">
                             Stay curious.<br>Build consistently.<br>Improve every version.
                         </p>
-                        <label>SH / 2026</label>
+                        <label id="mindsetMeta">SH / 2026</label>
+                        <button type="button" class="mini-btn" id="nextMindsetBtn">Next note ↻</button>
                     </aside>
                 </div>
             </section>
@@ -101,28 +103,28 @@
                     <p class="muted side-note">A snapshot of what I'm learning and practising. This list will grow as I build more.</p>
                 </div>
                 <div class="skills">
-                    <article>
+                    <article class="skill-card" data-proof="Built page sections, responsive layouts, and cards for this portfolio.">
                         <small>01</small>
                         <b>&lt;/ &gt;</b>
                         <h3>HTML & CSS</h3>
                         <p>Structuring pages and styling responsive layouts.</p>
                         <label>LEARNING & PRACTISING</label>
                     </article>
-                    <article>
+                    <article class="skill-card" data-proof="Used for interactivity, timers, and game logic in Tic Tac Toe, Reaction Test, and Study Planner.">
                         <small>02</small>
                         <b>JS</b>
                         <h3>JavaScript</h3>
                         <p>Adding interaction, logic and behaviour to websites.</p>
                         <label>LEARNING & PRACTISING</label>
                     </article>
-                    <article>
+                    <article class="skill-card" data-proof="Practising core programming logic, loops, arrays, and problem-solving fundamentals.">
                         <small>03</small>
                         <b>C</b>
                         <h3>C Programming</h3>
                         <p>Building problem-solving and programming fundamentals.</p>
                         <label>ACADEMIC PRACTICE</label>
                     </article>
-                    <article>
+                    <article class="skill-card" data-proof="Writing beginner scripts and practising problem-solving basics.">
                         <small>04</small>
                         <b>Py</b>
                         <h3>Python</h3>
@@ -130,6 +132,7 @@
                         <label>ACADEMIC PRACTICE</label>
                     </article>
                 </div>
+                <p class="skill-proof-output" id="skillProofBox">Tap any skill card above to see what I practised with it.</p>
             </section>
             <section class="wrap section" id="projects">
                 <div class="section-top">
@@ -213,6 +216,10 @@
                             </div>
                             <a href="reaction-test.html" aria-label="Open Reaction Test">↗</a>
                         </div>
+                        <div class="mini-reaction">
+                            <button type="button" class="mini-btn" id="reactionPad">Quick Reflex Test (Click to Start)</button>
+                            <small id="reactionResult">Beat 0.24s</small>
+                        </div>
                         <footer>
                             <span>JavaScript</span>
                             <span>DOM</span>
@@ -240,6 +247,14 @@
                             </div>
                             <a href="https://student-study-planner-omega.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Student Study Planner live demo">↗</a>
                         </div>
+                        <div class="planner-case">
+                            <button type="button" class="mini-btn" id="togglePlannerNotes">How I Built This</button>
+                            <ul class="planner-notes" id="plannerNotes" hidden>
+                                <li><b>Goal:</b> Organise study tasks, priorities, and deadlines cleanly.</li>
+                                <li><b>Stack:</b> HTML, CSS, and JavaScript.</li>
+                                <li><b>Next:</b> Add persistent storage and subject filters.</li>
+                            </ul>
+                        </div>
                         <footer>
                             <span>HTML</span>
                             <span>CSS</span>
@@ -258,7 +273,6 @@
                     </h2>
                     <p class="muted contact-copy">I'm open to learning, collaborating on beginner-friendly projects and connecting with other curious builders.</p>
                     <a class="btn primary" href="mailto:souravsharma6951@gmail.com?subject=Hello%20Shourya">Email me ↗</a>
-                    <p class="disclaimer">Before publishing, replace the sample email address with your real email and add your social profile links.</p>
                 </div>
             </section>
         </main>
@@ -271,5 +285,21 @@
             </p>
             <a href="#home">BACK TO TOP ↑</a>
         </footer>
+
+        <div class="term-backdrop" id="terminalModal" hidden>
+            <div class="term-window" role="dialog" aria-label="Developer Terminal">
+                <div class="term-header">
+                    <span>shourya@btech-it:~</span>
+                    <button type="button" class="mini-btn" id="closeTerminalBtn">Close</button>
+                </div>
+                <div class="term-output" id="termOutput">
+                    <div>Type <b>help</b> to see commands.</div>
+                </div>
+                <form class="term-form" id="termForm">
+                    <span>$</span>
+                    <input type="text" id="termInput" autocomplete="off" placeholder="help, about, skills, projects, clear" />
+                </form>
+            </div>
+        </div>
     </body>
 </html>
