@@ -983,3 +983,98 @@ nav a:hover {
         transition: none!important
     }
 }
+/* MOBILE WIDTH / HORIZONTAL OVERFLOW FIX */
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+.hero,
+.hero-copy,
+.visual,
+.section,
+.section-top,
+.about-grid,
+.skills,
+.projects,
+.projects article,
+.project-info,
+.playground,
+.play-card,
+.contact,
+.site-footer {
+    min-width: 0;
+}
+
+.visual {
+    width: 100%;
+    overflow: hidden;
+}
+
+.monogram-card {
+    max-width: 100%;
+}
+
+.skills article,
+.projects article,
+.play-card,
+.project-info > div {
+    min-width: 0;
+}
+
+.project-info h3,
+.project-info p {
+    overflow-wrap: anywhere;
+}
+
+.projects footer {
+    flex-wrap: wrap;
+}
+
+@media (max-width: 620px) {
+    .hero {
+        min-width: 0;
+    }
+
+    .visual {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .monogram-card {
+        width: min(270px, 100%);
+    }
+
+    .monogram {
+        font-size: clamp(105px, 32vw, 125px);
+    }
+
+    .f2 {
+        right: 0;
+    }
+
+    .skills {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .projects,
+    .playground {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .about-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .actions {
+        flex-wrap: wrap;
+    }
+}
+
+@media (min-width: 621px) and (max-width: 850px) {
+    .projects {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
