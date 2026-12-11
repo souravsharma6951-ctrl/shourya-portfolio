@@ -19,7 +19,6 @@
             <a class="logo" href="#home">
                 SH<span>.</span>
             </a>
-            <button id="openTerminalBtn" class="term-trigger" type="button" aria-label="Open developer terminal">&gt;_</button>
             <button id="menu" aria-label="Toggle menu" aria-expanded="false">☰</button>
             <nav id="nav">
                 <a href="#about">About</a>
@@ -285,21 +284,5 @@
             </p>
             <a href="#home">BACK TO TOP ↑</a>
         </footer>
-
-        <div class="term-backdrop" id="terminalModal" hidden>
-            <div class="term-window" role="dialog" aria-label="Developer Terminal">
-                <div class="term-header">
-                    <span>shourya@btech-it:~</span>
-                    <button type="button" class="mini-btn" id="closeTerminalBtn">Close</button>
-                </div>
-                <div class="term-output" id="termOutput">
-                    <div>Type <b>help</b> to see commands.</div>
-                </div>
-                <form class="term-form" id="termForm">
-                    <span>$</span>
-                    <input type="text" id="termInput" autocomplete="off" placeholder="help, about, skills, projects, clear" />
-                </form>
-            </div>
-        </div>
     </body>
 </html>
