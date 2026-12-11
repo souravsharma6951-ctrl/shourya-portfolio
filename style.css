@@ -1203,3 +1203,14 @@ body {
     font-size: 13px;
     outline: none;
 }
+/* Full name below the header logo */
+.hero-name {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(36px, 9vw, 52px);
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    color: #f1f5ff;
+    line-height: 1.1;
+    margin: 0 0 22px;
+    text-transform: uppercase;
+}
