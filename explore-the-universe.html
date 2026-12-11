@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050611">
+  <meta name="description" content="Explore the Universe — an interactive 3D space exploration experience.">
+  <title>Explore the Universe | Space Explorer</title>
+
+  <link rel="stylesheet" href="universe.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="index.html" class="back-link">← Portfolio</a>
+    <div class="brand">UNIVERSE<span>.</span></div>
+    <button id="exploreBtn" class="explore-btn">Explore Space</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">A JOURNEY BEYOND OUR WORLD</p>
+        <h1>Explore the <span>Universe</span></h1>
+        <p class="hero-description">
+          Discover distant worlds, mysterious galaxies and the
+          wonders hidden beyond our planet.
+        </p>
+        <button id="startBtn" class="primary-btn">
+          Begin Your Journey ↗
+        </button>
+      </div>
+
+      <div class="space-scene" id="spaceScene">
+        <div class="stars"></div>
+        <div class="planet planet-one"></div>
+        <div class="planet planet-two"></div>
+        <div class="planet planet-three"></div>
+        <div class="orbit"></div>
+      </div>
+    </section>
+
+    <section class="explorer" id="explorer">
+      <p class="eyebrow">OUR SOLAR SYSTEM</p>
+      <h2>Choose Your Destination</h2>
+      <p class="section-description">
+        Select a planet to discover its secrets.
+      </p>
+
+      <div class="planet-list" id="planetList">
+        <button class="planet-button" data-planet="Mercury">Mercury</button>
+        <button class="planet-button" data-planet="Venus">Venus</button>
+        <button class="planet-button" data-planet="Earth">Earth</button>
+        <button class="planet-button" data-planet="Mars">Mars</button>
+        <button class="planet-button" data-planet="Jupiter">Jupiter</button>
+        <button class="planet-button" data-planet="Saturn">Saturn</button>
+        <button class="planet-button" data-planet="Uranus">Uranus</button>
+        <button class="planet-button" data-planet="Neptune">Neptune</button>
+      </div>
+
+      <div class="planet-info" id="planetInfo">
+        <h3>Welcome, Explorer!</h3>
+        <p>Select a planet above to reveal information about it.</p>
+      </div>
+
+      <div class="space-facts">
+        <p class="eyebrow">DID YOU KNOW?</p>
+        <h2>Space is full of mysteries.</h2>
+        <p>There is still so much of the universe waiting to be discovered.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>EXPLORE THE UNIVERSE · MADE FOR CURIOUS MINDS</p>
+    <a href="index.html">Back to Portfolio</a>
+  </footer>
+
+  <script src="universe.js"></script>
+</body>
+</html>
