@@ -1203,3 +1203,9 @@ body {
     font-size: 13px;
     outline: none;
 }
+.social-links {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 14px;
+}
