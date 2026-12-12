@@ -401,3 +401,121 @@ if (solarContainer) {
 
   animate();
 }
+
+/* =================================
+   FULL-SCREEN CINEMATIC SOLAR SYSTEM
+================================= */
+
+.topbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 20;
+  background: linear-gradient(
+    180deg,
+    rgba(3, 4, 15, 0.85),
+    transparent
+  );
+  border-bottom: none;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  padding: 110px 7% 50px;
+  overflow: hidden;
+}
+
+.hero::before {
+  z-index: 1;
+  pointer-events: none;
+  width: 60%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(3, 4, 15, 0.95),
+    rgba(3, 4, 15, 0.55),
+    transparent
+  );
+  filter: none;
+  opacity: 1;
+}
+
+.hero-content {
+  z-index: 3;
+  width: 48%;
+  max-width: 600px;
+  pointer-events: none;
+}
+
+.hero-content button {
+  pointer-events: auto;
+}
+
+.space-scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+}
+
+#solarSystem3D {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+}
+
+#solarSystem3D canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.explorer {
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 750px) {
+  .hero {
+    min-height: 750px;
+    height: 100vh;
+    padding: 120px 6% 40px;
+    align-items: flex-start;
+  }
+
+  .hero-content {
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .space-scene {
+    opacity: 0.85;
+  }
+
+  .hero::before {
+    width: 100%;
+    background: linear-gradient(
+      180deg,
+      rgba(3, 4, 15, 0.8),
+      rgba(3, 4, 15, 0.25),
+      rgba(3, 4, 15, 0.7)
+    );
+  }
+}
